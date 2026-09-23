@@ -1,9 +1,9 @@
-<!-- 📊 Data Analytics Profile -->
+<!-- 🚀 Data Engineering Profile -->
 
 <p align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=00C853&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B+I'm+Nitish+Kumar+Singh;Data+Analyst;Data+Analytics+Enthusiast;Turning+Data+Into+Meaningful+Insights"
-    alt="Typing SVG" 
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=00C853&center=true&vCenter=true&width=850&lines=Hi+%F0%9F%91%8B+I'm+Nitish+Kumar+Singh;Data+Engineer;Data+Engineering+Enthusiast;Building+Reliable+Data+Pipelines;Turning+Data+Into+Insights"
+    alt="Typing SVG"
   />
 </p>
 
@@ -12,18 +12,20 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  🔹 <b>Data Analyst & Data Analytics Enthusiast</b><br>
-  🔹 Passionate about <b>analyzing data and finding meaningful insights</b><br>
-  🔹 Skilled in <b>Python, SQL, Excel & Power BI</b><br>
-  🔹 Interested in <b>Data Visualization, EDA & Business Analytics</b><br>
-  🔹 Always learning and exploring new data technologies
+  🔹 <b>Data Engineer & Data Analytics Enthusiast</b><br>
+  🔹 Experienced in <b>ETL/ELT, Data Pipelines & Data Transformation</b><br>
+  🔹 Skilled in <b>Python, SQL, PySpark, Power BI & DAX</b><br>
+  🔹 Interested in <b>Data Architecture, Data Modeling & Data Warehousing</b><br>
+  🔹 Focused on building <b>reliable, scalable and analytics-ready data solutions</b><br>
+  🔹 Always learning and exploring modern data technologies
 </p>
 
 ---
 
-<h2 align="center">📊 Data Analytics Tech Stack</h2>
+<h2 align="center">⚙️ Data Engineering Tech Stack</h2>
 
 <table align="center">
+
   <tr>
     <th align="left">🐍 Programming</th>
     <td>
@@ -34,61 +36,129 @@
   <tr>
     <th align="left">🗄️ Database & SQL</th>
     <td>
-      <img src="https://skillicons.dev/icons?i=mysql" />
+      <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
       <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
     </td>
   </tr>
 
   <tr>
-    <th align="left">📈 Data Analysis</th>
+    <th align="left">⚙️ Data Engineering</th>
+    <td>
+      <img src="https://img.shields.io/badge/ETL%2FELT-FF6F00?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+      <img src="https://img.shields.io/badge/Data%20Pipelines-2E7D32?style=for-the-badge" />
+    </td>
+  </tr>
+
+  <tr>
+    <th align="left">📊 Data Processing</th>
     <td>
       <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge&logo=microsoft&logoColor=white" />
     </td>
   </tr>
 
   <tr>
-    <th align="left">📊 Data Visualization</th>
+    <th align="left">🏗️ Data Architecture</th>
     <td>
-      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Data%20Modeling-6A5ACD?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Star%20Schema-4169E1?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Snowflake%20Schema-29B5E8?style=for-the-badge" />
     </td>
   </tr>
 
   <tr>
-    <th align="left">📑 Business Intelligence</th>
+    <th align="left">🔍 Data Quality</th>
+    <td>
+      <img src="https://img.shields.io/badge/Data%20Profiling-795548?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Data%20Validation-00897B?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Data%20Cleaning-43A047?style=for-the-badge" />
+    </td>
+  </tr>
+
+  <tr>
+    <th align="left">📈 Business Intelligence</th>
     <td>
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+      <img src="https://img.shields.io/badge/DAX-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" />
       <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
     </td>
   </tr>
 
   <tr>
-    <th align="left">🛠️ Tools</th>
+    <th align="left">🛠️ Tools & Version Control</th>
     <td>
       <img src="https://skillicons.dev/icons?i=git,github,vscode" />
     </td>
   </tr>
+
 </table>
 
 ---
 
-<h2 align="center">🔍 What I Work With</h2>
+<h2 align="center">🔧 What I Work With</h2>
 
 <p align="center">
+  📌 Data Extraction & Transformation<br>
+  📌 ETL / ELT Pipelines<br>
+  📌 Python Data Processing<br>
+  📌 PySpark Data Processing<br>
+  📌 SQL Queries & Optimization<br>
   📌 Data Cleaning & Preprocessing<br>
-  📌 Exploratory Data Analysis (EDA)<br>
-  📌 SQL Queries & Database Analysis<br>
-  📌 Excel Data Analysis<br>
-  📌 Power BI Dashboards<br>
-  📌 Data Visualization<br>
-  📌 Statistical Analysis<br>
-  📌 Business Insights & Reporting
+  📌 Data Integration<br>
+  📌 Data Architecture & Modeling<br>
+  📌 Star & Snowflake Schema<br>
+  📌 Data Warehousing<br>
+  📌 Data Profiling & Validation<br>
+  📌 Power BI & DAX Reporting<br>
+  📌 Business Insights & Stakeholder Reporting
 </p>
 
 ---
 
-<h2 align="center">💼 Internship Experience</h2>
+<h2 align="center">💼 Experience</h2>
+
+<h3>📊 Data Analytics Trainee | Physics Wallah</h3>
+
+<p>
+  <b>Remote</b> | <b>May 2026 – Present</b><br>
+  <b>Tools Used:</b> Excel, SQL, Python, Power BI, Power Query, DAX, PySpark
+</p>
+
+<ul>
+
+  <li>
+    <b>ETL/ELT & Integration:</b>
+    Engineered end-to-end data ingestion and transformation pipelines using
+    <b>Python, PySpark, and SQL</b>, cleaning and integrating multi-source
+    datasets for downstream analytics.
+  </li>
+
+  <li>
+    <b>Data Architecture & Modeling:</b>
+    Designed relational and analytical data models using
+    <b>star/snowflake schema</b> principles to optimize reporting efficiency
+    and reduce query latency.
+  </li>
+
+  <li>
+    <b>Data Governance & Quality:</b>
+    Implemented explicit data profiling and quality checks including
+    <b>schema validation, null handling, and duplicate removal</b>
+    to ensure high-fidelity reporting across enterprise datasets.
+  </li>
+
+  <li>
+    <b>BI & Stakeholder Reporting:</b>
+    Developed interactive <b>Power BI dashboards</b> leveraging advanced
+    <b>DAX, dynamic slicers, and custom KPI cards</b> to communicate
+    actionable trends to business stakeholders.
+  </li>
+
+</ul>
+
+---
 
 <h3>💻 EX-Frontend Developer Intern | Codec Technologies</h3>
 
@@ -98,43 +168,149 @@
 </p>
 
 <ul>
-  <li>Developed <b>responsive and user-friendly web interfaces</b> using HTML, CSS, and JavaScript, ensuring cross-device compatibility.</li>
-  <li>Built <b>interactive UI components and responsive layouts</b> to enhance usability and overall user experience.</li>
-  <li>Identified and resolved <b>frontend bugs and layout issues</b>, improving website performance, functionality, and responsiveness.</li>
-  <li>Applied <b>modern frontend development practices</b> to create clean, structured, and maintainable web pages.</li>
-  <li>Used <b>Git and GitHub</b> for version control, code management, and collaborative project development.</li>
+
+  <li>
+    Developed <b>responsive and user-friendly web interfaces</b>
+    using HTML, CSS, and JavaScript.
+  </li>
+
+  <li>
+    Built <b>interactive UI components and responsive layouts</b>
+    for web applications.
+  </li>
+
+  <li>
+    Identified and resolved <b>frontend bugs and layout issues</b>
+    to improve application functionality and responsiveness.
+  </li>
+
+  <li>
+    Applied <b>structured frontend development practices</b>
+    to create clean and maintainable web pages.
+  </li>
+
+  <li>
+    Used <b>Git and GitHub</b> for version control and collaborative
+    development.
+  </li>
+
 </ul>
 
 ---
 
-<h2 align="center">🚀 My Data Analytics Projects</h2>
+<h2 align="center">🚀 Data Engineering Projects</h2>
 
-<h3>📌 Customer Churn Analysis | Python</h3>
-
-<ul>
-  <li>Analyzed behavior of <b>7,043 telecom customers</b> to identify churn patterns based on tenure, contract type, and monthly charges.</li>
-  <li>Engineered new features including contract type buckets and tenure bands to improve customer segmentation and insights.</li>
-  <li>Generated <b>11 visualizations</b> including histograms, box plots, and heatmaps to highlight churn-prone segments.</li>
-  <li>Revealed that <b>38% of churned users</b> were on monthly contracts with less than 3-month tenure, suggesting early engagement strategies.</li>
-</ul>
-
-<h3>📱 Mobile Sales Dashboard | Power BI, DAX</h3>
+<h3>📌 ETL Data Pipeline | Python, PySpark, SQL</h3>
 
 <ul>
-  <li>Built an interactive Power BI dashboard to analyze mobile sales by brand, model, city, and month.</li>
-  <li>Created DAX measures and KPIs to track sales, transactions, quantity, and performance.</li>
-  <li>Used slicers, charts, maps, and tables for dynamic sales analysis and reporting.</li>
-  <li>Identified top-performing products, sales trends, ratings, and payment preferences.</li>
+
+  <li>
+    Developed an <b>ETL pipeline</b> to extract raw data, transform
+    inconsistent records, and load cleaned datasets into a SQL database.
+  </li>
+
+  <li>
+    Performed <b>data cleaning, validation and transformation</b>
+    using Python, Pandas and PySpark.
+  </li>
+
+  <li>
+    Implemented SQL-based transformations and validation checks to improve
+    <b>data consistency and quality</b>.
+  </li>
+
+  <li>
+    Structured the pipeline into reusable
+    <b>extraction, transformation and loading stages</b>.
+  </li>
+
 </ul>
 
-<h3>📊 Sales Dashboard for Regional Performance | SQL, Power BI</h3>
+<h3>📊 Sales Data Pipeline & Data Warehouse | SQL, Python</h3>
 
 <ul>
-  <li>Queried and joined <b>3 sales-related tables</b> covering over <b>25,000 rows</b> across 12 months and 5 regions using optimized SQL joins.</li>
-  <li>Built <b>10 dynamic measures and KPIs</b> in Power BI to track regional sales, return trends, and product performance.</li>
-  <li>Designed multipage dashboards with slicers and filters for region, product category, and time.</li>
-  <li>Detected a <b>14% sales drop post-festival in the South region</b>, providing an insight for a potential marketing recovery plan.</li>
+
+  <li>
+    Built a structured data workflow for processing sales data
+    from multiple source tables.
+  </li>
+
+  <li>
+    Used <b>SQL joins, aggregations and transformations</b>
+    to prepare analytics-ready datasets.
+  </li>
+
+  <li>
+    Designed dimensional structures using
+    <b>fact and dimension tables</b> for reporting and analysis.
+  </li>
+
+  <li>
+    Applied data validation techniques to identify
+    <b>missing, duplicate and inconsistent records</b>.
+  </li>
+
 </ul>
+
+<h3>📱 Mobile Sales Data Processing Pipeline | Python, SQL, Power BI</h3>
+
+<ul>
+
+  <li>
+    Processed mobile sales data using <b>Python and Pandas</b>
+    for downstream analytics.
+  </li>
+
+  <li>
+    Cleaned and transformed raw sales records before loading them
+    into structured datasets.
+  </li>
+
+  <li>
+    Used SQL queries to analyze <b>brands, models, cities,
+    transactions and monthly sales</b>.
+  </li>
+
+  <li>
+    Prepared clean datasets for <b>Power BI visualization and
+    business intelligence reporting</b>.
+  </li>
+
+</ul>
+
+---
+
+<h2 align="center">📊 Data Engineering Workflow</h2>
+
+<p align="center">
+
+<b>Data Sources</b>
+<br>
+⬇️
+<br>
+📥 <b>Data Extraction</b>
+<br>
+⬇️
+<br>
+🔄 <b>ETL / ELT</b>
+<br>
+⬇️
+<br>
+🧹 <b>Data Cleaning & Validation</b>
+<br>
+⬇️
+<br>
+⚡ <b>PySpark Processing</b>
+<br>
+⬇️
+<br>
+🗄️ <b>Database / Data Warehouse</b>
+<br>
+⬇️
+<br>
+📊 <b>Analytics & Reporting</b>
+
+</p>
 
 ---
 
@@ -142,15 +318,24 @@
 
 <p align="center">
 
-🏅 <b>Google Analytics Certification – 2026</b> | Google<br><br>
+🏅 <b>Google Analytics Certification – 2026</b> | Google
+<br><br>
 
-🏆 <b>Top 5% in SQL HackerRank Challenge – 2026</b> | Ranked Top 150 / 3,000+ Participants<br><br>
+🏆 <b>Top 5% in SQL HackerRank Challenge – 2026</b>
+| Ranked Top 150 / 3,000+ Participants
+<br><br>
 
-🤖 <b>Physics Wallah: Data Analytics with AI – 2026</b> | Certificate provided by Microsoft<br><br>
+🤖 <b>Physics Wallah: Data Analytics with AI – 2026</b>
+| Certificate provided by Microsoft
+<br><br>
 
-🐍 <b>Python – 30 Days Micro Course – 2026</b> | SkillCourse<br><br>
+🐍 <b>Python – 30 Days Micro Course – 2026</b>
+| SkillCourse
+<br><br>
 
-🗄️ <b>SQL – 30 Days Micro Course – 2026</b> | SkillCourse<br><br>
+🗄️ <b>SQL – 30 Days Micro Course – 2026</b>
+| SkillCourse
+<br><br>
 
 📊 <b>Top 10% in Excel Skill Course – 2026</b>
 
@@ -211,7 +396,7 @@
 ---
 
 <h3 align="center">
-  💡 "Turning Data Into Insights, Insights Into Decisions."
+  💡 "Building Reliable Data Pipelines, One Dataset at a Time."
 </h3>
 
 <p align="center">
