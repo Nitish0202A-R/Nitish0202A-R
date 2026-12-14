@@ -210,3 +210,27 @@
 <p align="center">
   ⭐ <b>Thanks for visiting my profile!</b> ⭐
 </p>
+
+
+<h2 align="center">🔥 GitHub Contribution Calendar</h2>
+
+<p align="center">
+  <img
+    width="100%"
+  <img src="https://ghchart.rshah.org/FF0000/nitish0202a-r" />
+    alt="GitHub Contribution Calendar"
+  />
+</p>
+
+
+
+<h2 align="center">📈 GitHub Contribution Graph</h2>
+
+<p align="center">
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=nitish0202a-r&bg_color=000000&color=FF0000&line=FF0000&point=FFFFFF&area=true&area_color=FF0000&hide_border=false&border_color=FF0000"
+    alt="GitHub Activity Graph"
+  />
+</p>
+
