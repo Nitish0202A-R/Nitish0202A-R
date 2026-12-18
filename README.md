@@ -2,7 +2,7 @@
 <!-- Upload README.md and the assets folder together to your profile repository. -->
 
 <p align="center">
-  <img src="./assets/01-profile.png" width="100%" alt="Nitish Kumar Singh — aspiring Python Data Engineer. BCA graduate with Python, SQL and analytics foundation. Open to work in India." />
+  <img src="./assets/01-profile-live.gif" width="100%" alt="Nitish Kumar Singh — aspiring Python Data Engineer. BCA graduate with Python, SQL and analytics foundation. Open to work in India." />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/03-ecosystem.png" width="100%" alt="Data Engineering Ecosystem — core skills and learning technologies separated." />
+  <img src="./assets/03-ecosystem-live.gif" width="100%" alt="Data Engineering Ecosystem — core skills and learning technologies separated." />
 </p>
 
 <details>
@@ -33,6 +33,17 @@
 </p>
 
 <!-- FUTURE PROJECTS: Add completed data engineering projects here when ready. -->
+
+<p align="center">
+  <a href="https://github.com/nitish0202a-r">
+    <img src="./assets/07-github-stats.svg" width="100%" alt="GitHub statistics and contribution calendar, refreshed by GitHub Actions." />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nitish0202a-r?tab=repositories">Repositories</a> · 
+  <a href="https://github.com/nitish0202a-r">View GitHub contribution activity</a>
+</p>
 
 <p align="center">
   <img src="./assets/05-credentials.png" width="100%" alt="Credentials and experience: Top 5% SQL Challenge, Top 10% Excel Skill Course, Debating Society and NSS, certifications and Codec Technologies internship." />
