@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="454" viewBox="0 0 1100 454" role="img" aria-label="GitHub activity dashboard"><defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#151620"/><stop offset=".55" stop-color="#0D1119"/><stop offset="1" stop-color="#200E18"/></linearGradient><linearGradient id="edge"><stop stop-color="#734552"/><stop offset=".45" stop-color="#303746"/><stop offset="1" stop-color="#E52A49"/></linearGradient></defs>
+<rect x="2" y="2" width="1096" height="450" rx="22" fill="url(#bg)" stroke="url(#edge)"/>
+<path d="M32 2H185" stroke="#FF405D" stroke-width="3"/>
+<text x="45" y="47" font-family="monospace" font-size="15" font-weight="600" fill="#FF8C9E" text-anchor="start">GITHUB ACTIVITY</text>
+<text x="45" y="91" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#F7F7FA" text-anchor="start">Developer stats dashboard</text>
+<text x="45" y="120" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#ADB5C7" text-anchor="start">Public GitHub metrics · Scheduled refresh every 6 hours</text>
+<rect x="45" y="145" width="160" height="93" rx="11" fill="#111722" stroke="#454050"/>
+<text x="57" y="169" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FF8C9E" text-anchor="start">Public repos</text>
+<text x="57" y="213" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7F7FA" text-anchor="start">—</text>
+<rect x="215" y="145" width="160" height="93" rx="11" fill="#111722" stroke="#454050"/>
+<text x="227" y="169" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FF8C9E" text-anchor="start">Followers</text>
+<text x="227" y="213" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7F7FA" text-anchor="start">—</text>
+<rect x="385" y="145" width="160" height="93" rx="11" fill="#111722" stroke="#454050"/>
+<text x="397" y="169" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FF8C9E" text-anchor="start">Public stars</text>
+<text x="397" y="213" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7F7FA" text-anchor="start">—</text>
+<rect x="555" y="145" width="160" height="93" rx="11" fill="#111722" stroke="#454050"/>
+<text x="567" y="169" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FF8C9E" text-anchor="start">Contributions</text>
+<text x="567" y="213" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7F7FA" text-anchor="start">—</text>
+<rect x="725" y="145" width="160" height="93" rx="11" fill="#111722" stroke="#454050"/>
+<text x="737" y="169" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FF8C9E" text-anchor="start">Current streak</text>
+<text x="737" y="213" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7F7FA" text-anchor="start">—</text>
+<rect x="895" y="145" width="160" height="93" rx="11" fill="#111722" stroke="#454050"/>
+<text x="907" y="169" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FF8C9E" text-anchor="start">Longest streak</text>
+<text x="907" y="213" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#F7F7FA" text-anchor="start">—</text>
+<rect x="45" y="255" width="1010" height="157" rx="12" fill="#111722" stroke="#454050"/>
+<text x="62" y="281" font-family="monospace" font-size="13" font-weight="600" fill="#74E8D1" text-anchor="start">CONTRIBUTION CALENDAR  /  LAST 12 MONTHS</text>
+<text x="62" y="326" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#F7F7FA" text-anchor="start">Calendar not available yet.</text>
+<text x="62" y="355" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#ADB5C7" text-anchor="start">Run the profile stats workflow to load your GitHub data.</text>
+<text x="45" y="437" font-family="monospace" font-size="14" font-weight="400" fill="#ADB5C7" text-anchor="start">Awaiting first workflow run — no sample counts are shown.</text>
+</svg>
