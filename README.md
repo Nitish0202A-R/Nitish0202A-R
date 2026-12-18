@@ -75,7 +75,11 @@ November 2025 – December 2025 | Remote
 <p align="center">
   <img src="./assets/06-contact.png" width="100%" alt="Open to junior data engineering, ETL and internship opportunities. Connect via LinkedIn, GitHub or email." />
 </p>
-
+<p align="center">
+  <img src="./assets/08-github-streak.svg"
+       width="100%"
+       alt="GitHub Engineering Activity" />
+</p>
 <p align="center">
   <a href="https://linkedin.com/in/nitishsingh2148"><strong>LinkedIn</strong></a> ·
   <a href="mailto:nitishsingh2148@gmail.com"><strong>Email</strong></a> ·
