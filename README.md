@@ -47,8 +47,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nitish0202a-r?tab=repositories">Repositories</a> · 
-  <a href="https://github.com/nitish0202a-r">View GitHub contribution activity</a>
+  <a href="https://github.com/nitish0202a-r?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-161B22?style=for-the-badge&logo=git&logoColor=FF3434" alt="Repositories"/>
+  </a>
+  <a href="https://github.com/nitish0202a-r#contribution-activity">
+    <img src="https://img.shields.io/badge/CONTRIBUTION_ACTIVITY-161B22?style=for-the-badge&logo=githubactions&logoColor=FF3434" alt="Contribution Activity"/>
+  </a>
 </p>
 
 <p align="center">
