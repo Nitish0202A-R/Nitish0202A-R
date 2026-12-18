@@ -91,11 +91,5 @@ November 2025 – December 2025 | Remote
        alt="GitHub Engineering Activity" />
 </p>
 <p align="center">
-  <a href="https://linkedin.com/in/nitishsingh2148"><strong>LinkedIn</strong></a> ·
-  <a href="mailto:nitishsingh2148@gmail.com"><strong>Email</strong></a> ·
-  <a href="https://github.com/nitish0202a-r"><strong>GitHub</strong></a>
-</p>
-
-<p align="center">
   <sub>Open to Python Data Engineer · Junior Data Engineer · Associate Data Engineer · ETL Developer · Data Engineering Intern roles.</sub>
 </p>
