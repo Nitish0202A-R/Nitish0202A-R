@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
 
       - name: Generate current GitHub metrics
         env:
@@ -37,5 +39,6 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Update profile statistics"
-            git push
+            git pull --rebase origin main
+            git push origin main
           fi
