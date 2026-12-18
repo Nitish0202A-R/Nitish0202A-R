@@ -6,9 +6,15 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/nitishsingh2148">LinkedIn</a> ·
-  <a href="mailto:nitishsingh2148@gmail.com">Email</a> ·
-  <a href="https://github.com/nitish0202a-r">GitHub</a>
+  <a href="https://linkedin.com/in/nitishsingh2148">
+  <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGMzQzNCIgZD0iTTMgMmgxOGExIDEgMCAwIDEgMSAxdjE4YTEgMSAwIDAgMS0xIDFIM2ExIDEgMCAwIDEtMS0xVjNhMSAxIDAgMCAxIDEtMXoiLz48cGF0aCBmaWxsPSIjMTYxQjIyIiBkPSJNNiAxMGgzdjlINnptMS41LTVhMS43IDEuNyAwIDEgMCAwIDMuNCAxLjcgMS43IDAgMCAwIDAtMy40ek0xMSAxMGgzdjEuMmMuNS0uOCAxLjMtMS41IDIuOC0xLjUgMi43IDAgMy4yIDEuOCAzLjIgNC4xVjE5aC0zdi00LjZjMC0xLS4xLTItMS41LTJTMTQgMTMuNSAxNCAxNC40VjE5aC0zeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"/>
+</a>
+  <a href="mailto:nitishsingh2148@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=FF3434" alt="Email"/>
+  </a>
+  <a href="https://github.com/nitish0202a-r">
+    <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=FF3434" alt="GitHub"/>
+  </a>
 </p>
 
 <p align="center">
