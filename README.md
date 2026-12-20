@@ -1,14 +1,15 @@
-<!-- NITISH KUMAR SINGH | DATA ENGINEERING PROFILE -->
-<!-- Upload README.md and the assets folder together to your profile repository. -->
+<!-- NITISH KUMAR SINGH | PYTHON DEVELOPER PROFILE -->
+<!-- Premium animated Black & Red edition -->
+<!-- Upload the NEW python-* assets into your existing root assets folder. Keep GitHub stats files and workflows unchanged. -->
 
 <p align="center">
-  <img src="./assets/01-profile-live.gif" width="100%" alt="Nitish Kumar Singh — aspiring Python Data Engineer. BCA graduate with Python, SQL and analytics foundation. Open to work in India." />
+  <img src="./assets/python-profile-live.gif" width="100%" alt="Nitish Kumar Singh — aspiring Python Developer. BCA graduate with Python and SQL foundation, learning backend development and REST APIs. Open to work in India." />
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/nitishsingh2148">
-  <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGMzQzNCIgZD0iTTMgMmgxOGExIDEgMCAwIDEgMSAxdjE4YTEgMSAwIDAgMS0xIDFIM2ExIDEgMCAwIDEtMS0xVjNhMSAxIDAgMCAxIDEtMXoiLz48cGF0aCBmaWxsPSIjMTYxQjIyIiBkPSJNNiAxMGgzdjlINnptMS41LTVhMS43IDEuNyAwIDEgMCAwIDMuNCAxLjcgMS43IDAgMCAwIDAtMy40ek0xMSAxMGgzdjEuMmMuNS0uOCAxLjMtMS41IDIuOC0xLjUgMi43IDAgMy4yIDEuOCAzLjIgNC4xVjE5aC0zdi00LjZjMC0xLS4xLTItMS41LTJTMTQgMTMuNSAxNCAxNC40VjE5aC0zeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"/>
-</a>
+    <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGMzQzNCIgZD0iTTMgMmgxOGExIDEgMCAwIDEgMSAxdjE4YTEgMSAwIDAgMS0xIDFIM2ExIDEgMCAwIDEtMS0xVjNhMSAxIDAgMCAxIDEtMXoiLz48cGF0aCBmaWxsPSIjMTYxQjIyIiBkPSJNNiAxMGgzdjlINnptMS41LTVhMS43IDEuNyAwIDEgMCAwIDMuNCAxLjcgMS43IDAgMCAwIDAtMy40ek0xMSAxMGgzdjEuMmMuNS0uOCAxLjMtMS41IDIuOC0xLjUgMi43IDAgMy4yIDEuOCAzLjIgNC4xVjE5aC0zdi00LjZjMC0xLS4xLTItMS41LTJTMTQgMTMuNSAxNCAxNC40VjE5aC0zeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"/>
+  </a>
   <a href="mailto:nitishsingh2148@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=FF3434" alt="Email"/>
   </a>
@@ -18,27 +19,27 @@
 </p>
 
 <p align="center">
-  <img src="./assets/02-focus.png" width="100%" alt="Engineering focus: Python and SQL, learning data pipelines and distributed processing, analytics and quality." />
+  <img src="./assets/python-focus.png" width="100%" alt="Python, SQL, backend development, REST APIs and database foundations." />
 </p>
 
 <p align="center">
-  <img src="./assets/03-ecosystem-live.gif" width="100%" alt="Data Engineering Ecosystem — core skills and learning technologies separated." />
+  <img src="./assets/python-ecosystem-live.gif" width="100%" alt="Python Developer Ecosystem: core skills and backend technologies currently learning." />
 </p>
 
 <details>
 <summary>View technical skills as text</summary>
 
-**Core skills:** Python, SQL, MySQL, Pandas, NumPy, Jupyter Notebook, Power BI, Tableau, Excel, Git, GitHub, VS Code.
+**Core skills:** Python fundamentals, variables, data types, operators, control flow, loops, strings, collections, functions, exception handling, SQL, MySQL, Git, GitHub, VS Code, Pandas, NumPy, Jupyter Notebook.
 
-**Currently learning:** ETL/ELT, Spark, PySpark, Kafka, Airflow, dbt, PostgreSQL, Snowflake, Databricks, AWS, S3, Redshift, Docker, Linux, GitHub Actions, Pytest, data quality, monitoring, data modeling, batch and stream processing, incremental loading, DSA with Python.
+**Currently learning:** Object-oriented programming (OOP), DSA with Python, asynchronous programming, FastAPI, REST APIs, HTTP, Pydantic, CRUD operations, PostgreSQL, SQLAlchemy, database design, JWT authentication, Pytest, Docker, Linux, GitHub Actions and logging.
 
 </details>
 
 <p align="center">
-  <img src="./assets/04-pipeline.png" width="100%" alt="Target pipeline architecture: sources, ingestion, processing, storage, transformation and analytics; Airflow orchestration and data quality." />
+  <img src="./assets/python-backend-architecture.png" width="100%" alt="Target backend architecture: client, FastAPI REST API, Python service layer, SQLAlchemy data access, PostgreSQL database and API response; authentication, validation, testing and logging." />
 </p>
 
-<!-- FUTURE PROJECTS: Add completed data engineering projects here when ready. -->
+<!-- FUTURE PROJECTS: Add completed Python and backend development projects here when ready. -->
 
 <p align="center">
   <a href="https://github.com/nitish0202a-r">
@@ -56,7 +57,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/05-credentials.png" width="100%" alt="Credentials and experience: Top 5% SQL Challenge, Top 10% Excel Skill Course, Debating Society and NSS, certifications and Codec Technologies internship." />
+  <img src="./assets/python-credentials.png" width="100%" alt="Credentials, certifications, professional experience and leadership achievements." />
 </p>
 
 <details>
@@ -83,13 +84,13 @@ November 2025 – December 2025 | Remote
 </details>
 
 <p align="center">
-  <img src="./assets/06-contact.png" width="100%" alt="Open to junior data engineering, ETL and internship opportunities. Connect via LinkedIn, GitHub or email." />
+  <img src="./assets/python-contact.png" width="100%" alt="Open to entry-level Python Developer and Backend Developer opportunities. Connect via LinkedIn, GitHub or email." />
 </p>
+
 <p align="center">
-  <img src="./assets/08-github-streak.svg"
-       width="100%"
-       alt="GitHub Engineering Activity" />
+  <img src="./assets/08-github-streak.svg" width="100%" alt="GitHub Engineering Activity" />
 </p>
+
 <p align="center">
-  <sub>Open to Python Data Engineer · Junior Data Engineer · Associate Data Engineer · ETL Developer · Data Engineering Intern roles.</sub>
+  <sub>Open to Python Developer · Junior Python Developer · Python Backend Developer · Junior Backend Developer · Software Developer Intern roles.</sub>
 </p>
