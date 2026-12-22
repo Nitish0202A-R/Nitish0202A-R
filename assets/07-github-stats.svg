@@ -409,5 +409,6 @@
 <rect x="931" y="393" width="14" height="14" rx="2" fill="#FF8C9E" stroke="none"/>
 <rect x="948" y="291" width="14" height="14" rx="2" fill="#5B2535" stroke="none"/>
 <rect x="948" y="308" width="14" height="14" rx="2" fill="#5B2535" stroke="none"/>
-<text x="45" y="437" font-family="monospace" font-size="14" font-weight="400" fill="#ADB5C7" text-anchor="start">Last successful refresh: 2026-12-21 15:26 UTC</text>
+<rect x="948" y="325" width="14" height="14" rx="2" fill="#242B38" stroke="none"/>
+<text x="45" y="437" font-family="monospace" font-size="14" font-weight="400" fill="#ADB5C7" text-anchor="start">Last successful refresh: 2026-12-22 00:38 UTC</text>
 </svg>
